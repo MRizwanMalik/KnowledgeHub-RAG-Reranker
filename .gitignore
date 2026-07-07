@@ -1,0 +1,13 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pkl
+chroma_db/
+.DS_Store
+.idea/
+.vscode/
+*.log
+lora-tinyllama-demo/
+**/vector_store.pkl
+**/.streamlit/secrets.toml
